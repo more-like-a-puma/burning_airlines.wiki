@@ -4,6 +4,7 @@
 * Entry page – login or new user register
 * Admin views - planes
 * persistent navigation – new plane button or new flight
+  - second level
 * new plane form  - CREATE/SET   - /airplanes
 * display of plane rows etc once new plane has been submitted  -GET  -airplanes/id
 * Admin views – flights - /flights
